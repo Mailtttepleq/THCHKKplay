@@ -1,0 +1,29 @@
+# 住宅内景摄影素材
+
+均为直接下载的 JPEG，未裁剪、重编码、生成或加字。仅作虚构网站的场景示意，照片不来自同一套住房，也不能用于证明具体房源。
+
+## Unsplash
+
+[Unsplash License](https://unsplash.com/license) · 以下为原始 CDN 地址。图片接口没有提供可核对的官方标题，不将场景推断作为原始标题。
+
+1. https://images.unsplash.com/photo-1522708323590-d24dbb6b0267 （原图署名 Deborah Cortelazzi）
+2. https://images.unsplash.com/photo-1560448204-e02f11c3d0e2
+3. https://images.unsplash.com/photo-1505693416388-ac5ce068fe85
+4. https://images.unsplash.com/photo-1484154218962-a197022b5858
+5. https://images.unsplash.com/photo-1552321554-5fefe8c9ef14
+6. https://images.unsplash.com/photo-1560448204-603b3fc33ddc
+7. https://images.unsplash.com/photo-1554995207-c18c203602cb
+8. https://images.unsplash.com/photo-1600210492486-724fe5c67fb0
+9. https://images.unsplash.com/photo-1505691938895-1758d7feb511
+10. https://images.unsplash.com/photo-1586023492125-27b2c045efd7
+
+1–10 选图参考（按家具识别推测，非官方标题）：1 客餐厅，2 起居室、推拉门附近，3 卧室，4 厨房及灶具，5 洗漱区（竖图），6 餐桌及沙发，7 起居室与桌椅，8 明亮客餐厅，9 窗边家居与床品，10 客厅家具。使用前请人工复核具体房型及人物情况。
+
+## Shopify Burst
+
+[Burst 使用条款](https://www.shopify.com/stock-photos/legal/terms) · 名称来自图库原始文件名。
+
+11. Loft Style Bedroom · 阁楼风卧室：https://burst.shopifycdn.com/photos/loft-style-bedroom.jpg
+12. Kitchen Ready For Cooking · 厨房：https://burst.shopifycdn.com/photos/kitchen-ready-for-cooking.jpg
+13. A White Door At The End Of A Long White Hallway · 白色长走廊尽头的白门（竖图）：https://burst.shopifycdn.com/photos/a-white-door-at-the-end-of-a-long-white-hallway.jpg
+14. Modern Stairwell Looking Up · 仰拍现代楼梯间（横图）：https://burst.shopifycdn.com/photos/modern-stairwell-looking-up.jpg
